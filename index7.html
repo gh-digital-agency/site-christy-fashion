@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christy Fashion — Salon de Coiffure & Beauté aux Deux Plateaux</title>
+    <meta name="description" content="Salon de coiffure et de beauté à Abidjan (Deux Plateaux, Cocody). Coiffure, massages, soins du visage. 10 ans d'expérience." />
+    <meta property="og:title" content="Christy Fashion — Salon de Coiffure & Beauté" />
+    <meta property="og:description" content="Votre beauté entre les mains d'une experte aux Deux Plateaux, Abidjan." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --color-cream: #FAF7F2;
+        --color-cream-dark: #F0EAD6;
+        --color-gold: #C5A059;
+        --color-gold-hover: #B08D4C;
+        --color-rose-powder: #E8B4B8;
+        --color-rose-powder-dark: #D89EA2;
+        --color-dark-gray: #2D2D2D;
+        --color-charcoal: #1A1A1A;
+        --font-serif: 'Playfair Display', serif;
+        --font-sans: 'Inter', sans-serif;
+      }
+
+      body {
+        font-family: var(--font-sans);
+        background-color: var(--color-cream);
+        color: var(--color-dark-gray);
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-serif);
+      }
+    </style>
+  </head>
+  <body class="bg-[#FAF7F2] text-[#2D2D2D] antialiased selection:bg-[#C5A059] selection:text-white">
+
+    <!-- 1. HEADER / NAVIGATION -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#FAF7F2]/90 backdrop-blur-md border-b border-[#EAE3D9] transition-all duration-300" id="header">
+      <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2 group">
+          <span class="font-serif text-2xl md:text-3xl font-bold tracking-wide text-[#2D2D2D] group-hover:text-[#C5A059] transition-colors">
+            Christy <span class="text-[#C5A059] italic font-normal">Fashion</span>
+          </span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+          <a href="#home" class="hover:text-[#C5A059] transition-colors">Accueil</a>
+          <a href="#about" class="hover:text-[#C5A059] transition-colors">À propos</a>
+          <a href="#services" class="hover:text-[#C5A059] transition-colors">Services</a>
+          <a href="#gallery" class="hover:text-[#C5A059] transition-colors">Galerie</a>
+          <a href="#reviews" class="hover:text-[#C5A059] transition-colors">Avis</a>
+          <a href="#contact" class="hover:text-[#C5A059] transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right CTA Button -->
+        <div class="hidden md:block">
+          <a href="#contact" class="inline-flex items-center gap-2 bg-[#C5A059] hover:bg-[#B08D4C] text-white px-6 py-2.5 rounded-full text-sm font-medium tracking-wide shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Réserver</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="menu-toggle" class="md:hidden p-2 text-[#2D2D2D] hover:text-[#C5A059] focus:outline-none" aria-label="Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-[#FAF7F2] border-b border-[#EAE3D9] shadow-lg py-6 px-8 flex flex-col gap-4 animate-fadeIn">
+        <a href="#home" class="mobile-link text-lg font-medium hover:text-[#C5A059]">Accueil</a>
+        <a href="#about" class="mobile-link text-lg font-medium hover:text-[#C5A059]">À propos</a>
+        <a href="#services" class="mobile-link text-lg font-medium hover:text-[#C5A059]">Services</a>
+        <a href="#gallery" class="mobile-link text-lg font-medium hover:text-[#C5A059]">Galerie</a>
+        <a href="#reviews" class="mobile-link text-lg font-medium hover:text-[#C5A059]">Avis</a>
+        <a href="#contact" class="mobile-link text-lg font-medium hover:text-[#C5A059]">Contact</a>
+        <a href="#contact" class="mobile-link inline-flex justify-center items-center gap-2 bg-[#C5A059] text-white px-6 py-3 rounded-full text-base font-medium mt-2 shadow">
+          <i data-lucide="calendar" class="w-5 h-5"></i>
+          <span>Réserver</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- 2. HERO SECTION (ACCUEIL) -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-gradient-to-b from-[#F5EFE6] to-[#FAF7F2]">
+      <!-- Background Decorative Elements -->
+      <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#C5A059_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none"></div>
+      
+      <div class="max-w-7xl mx-auto px-6 py-16 md:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+          <div class="inline-flex items-center gap-2 bg-[#EAE3D9]/60 border border-[#DCD4C7] px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase text-[#C5A059]">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            <span>Salon de Coiffure & Beauté d'Excellence</span>
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-[#2D2D2D]">
+            Votre beauté entre les mains d'une <span class="text-[#C5A059] italic">experte</span> depuis 10 ans
+          </h1>
+          <p class="text-lg md:text-xl text-[#555555] max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+            Sublimez votre style avec nos prestations haut de gamme en coiffure, massages relaxants et soins du visage d'exception au cœur des Deux Plateaux.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+            <a href="#services" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#2D2D2D] hover:bg-[#1A1A1A] text-white px-8 py-4 rounded-full font-medium text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+              <span>Découvrir nos services</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/2250000000000" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#20ba5a] text-white px-8 py-4 rounded-full font-medium text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Réserver sur WhatsApp</span>
+            </a>
+          </div>
+          <!-- Trust Indicators -->
+          <div class="pt-8 flex items-center justify-center lg:justify-start gap-8 border-t border-[#EAE3D9]">
+            <div>
+              <p class="font-serif text-3xl font-bold text-[#C5A059]">10+</p>
+              <p class="text-xs text-[#666666] uppercase tracking-wider font-medium">Années d'expérience</p>
+            </div>
+            <div class="h-10 w-px bg-[#EAE3D9]"></div>
+            <div>
+              <p class="font-serif text-3xl font-bold text-[#C5A059]">5/5</p>
+              <p class="text-xs text-[#666666] uppercase tracking-wider font-medium">Avis clients</p>
+            </div>
+            <div class="h-10 w-px bg-[#EAE3D9]"></div>
+            <div>
+              <p class="font-serif text-3xl font-bold text-[#C5A059]">100%</p>
+              <p class="text-xs text-[#666666] uppercase tracking-wider font-medium">Sur-mesure</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <!-- Decorative Frame -->
+            <div class="absolute -inset-4 bg-gradient-to-tr from-[#C5A059]/30 to-[#E8B4B8]/30 rounded-3xl transform rotate-2 blur-sm"></div>
+            <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/5]">
+              <img src="christyfashion/beaute.jpg" alt="Salon Christy Fashion Abidjan" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
+                <span class="bg-[#C5A059] text-white text-xs font-semibold px-3 py-1 rounded-full w-max mb-2">Deux Plateaux, Cocody</span>
+                <h3 class="font-serif text-xl font-bold">L'Élégance au Féminin</h3>
+                <p class="text-xs text-gray-200 mt-1">Un cadre luxueux et chaleureux dédié à votre bien-être.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECTION À PROPOS -->
+    <section id="about" class="py-24 bg-white relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- About Images Collage -->
+          <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+            <div class="space-y-4">
+              <div class="rounded-2xl overflow-hidden shadow-md aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=600" alt="Soins et coiffure" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+              <div class="bg-[#F5EFE6] p-6 rounded-2xl text-center flex flex-col justify-center">
+                <i data-lucide="award" class="w-8 h-8 text-[#C5A059] mx-auto mb-2"></i>
+                <h4 class="font-serif font-bold text-lg">Savoir-faire unique</h4>
+                <p class="text-xs text-[#666666] mt-1">Des techniques modernes adaptées à tous types de cheveux.</p>
+              </div>
+            </div>
+            <div class="space-y-4 pt-8">
+              <div class="bg-[#FAF7F2] p-6 rounded-2xl text-center flex flex-col justify-center">
+                <i data-lucide="heart" class="w-8 h-8 text-[#E8B4B8] mx-auto mb-2"></i>
+                <h4 class="font-serif font-bold text-lg">Accueil Chaleureux</h4>
+                <p class="text-xs text-[#666666] mt-1">Une attention particulière portée à chacune de nos clientes.</p>
+              </div>
+              <div class="rounded-2xl overflow-hidden shadow-md aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&q=80&w=600" alt="Massages et soins" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+              </div>
+            </div>
+          </div>
+
+          <!-- About Text Content -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 bg-[#F5EFE6] px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase text-[#C5A059]">
+              <span>À propos de nous</span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#2D2D2D] leading-tight">
+              Bienvenue chez <span class="text-[#C5A059]">Christy Fashion</span>, votre havre de beauté aux Deux Plateaux
+            </h2>
+            <p class="text-[#555555] font-light leading-relaxed text-base md:text-lg">
+              Établi au cœur de Cocody (Deux Plateaux), le salon <strong>Christy Fashion</strong> incarne l'alliance parfaite entre élégance, modernité et bien-être. Porté par la passion et l'expertise reconnue de sa gérante avec plus de 10 ans d'expérience dans la coiffure et l'esthétique, notre salon est devenu la référence incontournable pour celles et ceux qui recherchent l'excellence.
+            </p>
+            <p class="text-[#555555] font-light leading-relaxed text-base">
+              Nous vous offrons un accueil personnalisé et chaleureux dans un cadre raffiné. Que ce soit pour une coiffure sophistiquée, des tresses impeccables, un massage profondément relaxant ou un soin du visage revitalisant, chaque prestation est pensée pour sublimer votre beauté naturelle et vous offrir un moment de détente absolue.
+            </p>
+
+            <!-- Feature Checklist -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-[#F5EFE6] flex items-center justify-center text-[#C5A059] shrink-0">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium">10 ans d'expertise</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-[#F5EFE6] flex items-center justify-center text-[#C5A059] shrink-0">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium">Produits haut de gamme</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-[#F5EFE6] flex items-center justify-center text-[#C5A059] shrink-0">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium">Cadre intime et relaxant</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-[#F5EFE6] flex items-center justify-center text-[#C5A059] shrink-0">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-sm font-medium">Conseils personnalisés</span>
+              </div>
+            </div>
+
+            <div class="pt-4">
+              <a href="#contact" class="inline-flex items-center gap-2 bg-[#C5A059] hover:bg-[#B08D4C] text-white px-7 py-3 rounded-full text-sm font-medium tracking-wide shadow transition-all">
+                <span>Prendre rendez-vous</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECTION SERVICES -->
+    <section id="services" class="py-24 bg-[#FAF7F2] relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 bg-[#EAE3D9]/60 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase text-[#C5A059]">
+            <span>Nos Prestations</span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2D2D2D]">
+            Des soins d'exception pour <span class="text-[#C5A059]">sublimer</span> votre style
+          </h2>
+          <p class="text-[#666666] text-base md:text-lg font-light">
+            Découvrez notre gamme complète de services coiffure et beauté dispensés avec passion et savoir-faire.
+          </p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Service 1 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-[#EAE3D9]/80 flex flex-col">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=600" alt="Coiffure & Tresses" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-[#2D2D2D] font-serif font-bold text-sm px-3 py-1 rounded-full shadow">
+                Tendance
+              </div>
+            </div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-[#C5A059] mb-2">
+                  <i data-lucide="scissors" class="w-5 h-5"></i>
+                  <span class="text-xs font-semibold uppercase tracking-wider">Coiffure</span>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-[#2D2D2D] mb-3">Coiffure & Tresses</h3>
+                <p class="text-[#666666] text-sm font-light leading-relaxed mb-6">
+                  Tresses africaines soignées, nattes collées, vanilles, poses de perruques et coiffures sur-mesure adaptées à votre morphologie.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-[#F0EAD6] flex items-center justify-between">
+                <span class="text-xs text-[#888] font-medium">Sur devis / Réservation</span>
+                <a href="#contact" class="inline-flex items-center gap-1 text-sm font-semibold text-[#C5A059] hover:text-[#B08D4C]">
+                  <span>Réserver</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-[#EAE3D9]/80 flex flex-col">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&q=80&w=600" alt="Massages relaxants" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-[#2D2D2D] font-serif font-bold text-sm px-3 py-1 rounded-full shadow">
+                Bien-être
+              </div>
+            </div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-[#C5A059] mb-2">
+                  <i data-lucide="feather" class="w-5 h-5"></i>
+                  <span class="text-xs font-semibold uppercase tracking-wider">Détente</span>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-[#2D2D2D] mb-3">Massages relaxants</h3>
+                <p class="text-[#666666] text-sm font-light leading-relaxed mb-6">
+                  Massages corporels délassants pour relâcher toutes les tensions, évacuer le stress du quotidien et retrouver un équilibre total.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-[#F0EAD6] flex items-center justify-between">
+                <span class="text-xs text-[#888] font-medium">Séance sur rendez-vous</span>
+                <a href="#contact" class="inline-flex items-center gap-1 text-sm font-semibold text-[#C5A059] hover:text-[#B08D4C]">
+                  <span>Réserver</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-[#EAE3D9]/80 flex flex-col">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=600" alt="Soins du visage" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-[#2D2D2D] font-serif font-bold text-sm px-3 py-1 rounded-full shadow">
+                Éclat
+              </div>
+            </div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-[#C5A059] mb-2">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                  <span class="text-xs font-semibold uppercase tracking-wider">Esthétique</span>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-[#2D2D2D] mb-3">Soins du visage</h3>
+                <p class="text-[#666666] text-sm font-light leading-relaxed mb-6">
+                  Nettoyage en profondeur, gommage, masques purifiants et hydratation intense pour un teint lumineux, net et revitalisé.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-[#F0EAD6] flex items-center justify-between">
+                <span class="text-xs text-[#888] font-medium">Soin personnalisé</span>
+                <a href="#contact" class="inline-flex items-center gap-1 text-sm font-semibold text-[#C5A059] hover:text-[#B08D4C]">
+                  <span>Réserver</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-[#EAE3D9]/80 flex flex-col">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&q=80&w=600" alt="Coloration & Brushing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-[#2D2D2D] font-serif font-bold text-sm px-3 py-1 rounded-full shadow">
+                Style
+              </div>
+            </div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-[#C5A059] mb-2">
+                  <i data-lucide="palette" class="w-5 h-5"></i>
+                  <span class="text-xs font-semibold uppercase tracking-wider">Coiffure</span>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-[#2D2D2D] mb-3">Coloration & Brushing</h3>
+                <p class="text-[#666666] text-sm font-light leading-relaxed mb-6">
+                  Colorations éclatantes, balayages subtils et brushings parfaits pour un tombé souple, brillant et élégant en toutes occasions.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-[#F0EAD6] flex items-center justify-between">
+                <span class="text-xs text-[#888] font-medium">Technique pro</span>
+                <a href="#contact" class="inline-flex items-center gap-1 text-sm font-semibold text-[#C5A059] hover:text-[#B08D4C]">
+                  <span>Réserver</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-[#EAE3D9]/80 flex flex-col md:col-span-2 lg:col-span-1">
+            <div class="relative h-56 overflow-hidden">
+              <img src="christyfashion/capilaire.jpg" alt="Soins capillaires" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-[#2D2D2D] font-serif font-bold text-sm px-3 py-1 rounded-full shadow">
+                Réparation
+              </div>
+            </div>
+            <div class="p-8 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-[#C5A059] mb-2">
+                  <i data-lucide="shield-check" class="w-5 h-5"></i>
+                  <span class="text-xs font-semibold uppercase tracking-wider">Santé du cheveu</span>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-[#2D2D2D] mb-3">Soins capillaires</h3>
+                <p class="text-[#666666] text-sm font-light leading-relaxed mb-6">
+                  Traitements profonds à la kératine, bains d'huile régénérants et protocoles réparateurs pour redonner force, brillance et vitalité à vos cheveux.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-[#F0EAD6] flex items-center justify-between">
+                <span class="text-xs text-[#888] font-medium">Bains nutritifs</span>
+                <a href="#contact" class="inline-flex items-center gap-1 text-sm font-semibold text-[#C5A059] hover:text-[#B08D4C]">
+                  <span>Réserver</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GALERIE DE RÉALISATIONS -->
+    <section id="gallery" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 bg-[#F5EFE6] px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase text-[#C5A059]">
+            <span>Galerie Photo</span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2D2D2D]">
+            Aperçu de nos <span class="text-[#C5A059]">créations</span>
+          </h2>
+          <p class="text-[#666666] text-base md:text-lg font-light">
+            Plongez dans l'univers de Christy Fashion à travers nos réalisations et notre ambiance chaleureuse.
+          </p>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="group relative rounded-2xl overflow-hidden shadow-md aspect-square">
+            <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&q=80&w=600" alt="Galerie 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <span class="text-white font-serif text-lg font-semibold">Tresses & Brushing</span>
+            </div>
+          </div>
+          <div class="group relative rounded-2xl overflow-hidden shadow-md aspect-square">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&q=80&w=600" alt="Galerie 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <span class="text-white font-serif text-lg font-semibold">Massages & Bien-être</span>
+            </div>
+          </div>
+          <div class="group relative rounded-2xl overflow-hidden shadow-md aspect-square">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=600" alt="Galerie 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <span class="text-white font-serif text-lg font-semibold">Coiffure sur-mesure</span>
+            </div>
+          </div>
+          <div class="group relative rounded-2xl overflow-hidden shadow-md aspect-square">
+            <img src="christyfashion/capilaire.jpg" alt="Galerie 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <span class="text-white font-serif text-lg font-semibold">Soins du visage</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECTION AVIS CLIENTS -->
+    <section id="reviews" class="py-24 bg-[#FAF7F2] relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <div class="inline-flex items-center gap-2 bg-[#EAE3D9]/60 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase text-[#C5A059]">
+            <span>Témoignages</span>
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#2D2D2D]">
+            Ce que disent nos <span class="text-[#C5A059]">clientes</span>
+          </h2>
+          <p class="text-[#666666] text-base md:text-lg font-light">
+            La satisfaction de nos clientes est notre plus belle récompense.
+          </p>
+        </div>
+
+        <!-- Reviews Grid (3 cards) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Avis 1 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-[#EAE3D9] flex flex-col justify-between relative">
+            <div class="absolute top-6 right-6 text-[#C5A059]/20 font-serif text-6xl leading-none select-none">“</div>
+            <div class="space-y-4">
+              <!-- 5 Stars -->
+              <div class="flex items-center gap-1 text-[#C5A059]">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <p class="text-[#444444] text-base font-light italic leading-relaxed">
+                "Christy est une vraie professionnelle avec 10 ans d'expérience. Le résultat est toujours impeccable."
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-[#F0EAD6] flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-[#C5A059]/20 text-[#C5A059] font-serif font-bold flex items-center justify-center">
+                AK
+              </div>
+              <div>
+                <h4 class="font-serif font-bold text-sm text-[#2D2D2D]">Awa K.</h4>
+                <p class="text-xs text-[#888888]">Cliente fidélisée</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Avis 2 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-[#EAE3D9] flex flex-col justify-between relative">
+            <div class="absolute top-6 right-6 text-[#C5A059]/20 font-serif text-6xl leading-none select-none">“</div>
+            <div class="space-y-4">
+              <!-- 5 Stars -->
+              <div class="flex items-center gap-1 text-[#C5A059]">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <p class="text-[#444444] text-base font-light italic leading-relaxed">
+                "Un accueil chaleureux et des massages relaxants qui font vraiment du bien. Je recommande !"
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-[#F0EAD6] flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-[#E8B4B8]/30 text-[#D89EA2] font-serif font-bold flex items-center justify-center">
+                MT
+              </div>
+              <div>
+                <h4 class="font-serif font-bold text-sm text-[#2D2D2D]">Mariam T.</h4>
+                <p class="text-xs text-[#888888]">Cliente coiffure & massage</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Avis 3 -->
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-[#EAE3D9] flex flex-col justify-between relative">
+            <div class="absolute top-6 right-6 text-[#C5A059]/20 font-serif text-6xl leading-none select-none">“</div>
+            <div class="space-y-4">
+              <!-- 5 Stars -->
+              <div class="flex items-center gap-1 text-[#C5A059]">
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              </div>
+              <p class="text-[#444444] text-base font-light italic leading-relaxed">
+                "Ouvert jusqu'à 20h30, c'est très pratique après le travail. Service au top."
+              </p>
+            </div>
+            <div class="pt-6 mt-6 border-t border-[#F0EAD6] flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-[#C5A059]/20 text-[#C5A059] font-serif font-bold flex items-center justify-center">
+                FD
+              </div>
+              <div>
+                <h4 class="font-serif font-bold text-sm text-[#2D2D2D]">Fatou D.</h4>
+                <p class="text-xs text-[#888888]">Cliente régulière</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SECTION RÉSERVATION / CONTACT -->
+    <section id="contact" class="py-24 bg-gradient-to-b from-[#FAF7F2] to-[#F5EFE6] relative">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="bg-white rounded-3xl shadow-xl border border-[#EAE3D9] overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left Info Column -->
+          <div class="lg:col-span-5 bg-[#2D2D2D] text-white p-8 md:p-12 flex flex-col justify-between space-y-8">
+            <div>
+              <div class="inline-flex items-center gap-2 bg-[#C5A059]/30 text-[#C5A059] px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase mb-6">
+                <span>Contact & Horaires</span>
+              </div>
+              <h3 class="font-serif text-3xl font-bold mb-4">Informations pratiques</h3>
+              <p class="text-gray-300 font-light text-sm leading-relaxed">
+                Venez vivre une expérience beauté unique aux Deux Plateaux. Notre équipe vous accueille dans un cadre élégant.
+              </p>
+            </div>
+
+            <div class="space-y-6 text-sm">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-[#C5A059]/20 flex items-center justify-center text-[#C5A059] shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white">Adresse</h4>
+                  <p class="text-gray-300 font-light">Deux Plateaux, Cocody, Abidjan</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-[#C5A059]/20 flex items-center justify-center text-[#C5A059] shrink-0 mt-0.5">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white">Horaires d'ouverture</h4>
+                  <p class="text-gray-300 font-light">Lundi–Samedi : 08h–20h30</p>
+                  <p class="text-gray-300 font-light">Dimanche : 14h–20h</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-[#C5A059]/20 flex items-center justify-center text-[#C5A059] shrink-0 mt-0.5">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-white">Téléphone / WhatsApp</h4>
+                  <p class="text-gray-300 font-light">+225 00 00 00 00 00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-6 border-t border-gray-800 flex items-center gap-4">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-[#C5A059] text-white flex items-center justify-center transition-colors" aria-label="Instagram">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-[#C5A059] text-white flex items-center justify-center transition-colors" aria-label="Facebook">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+              </a>
+              <a href="https://wa.me/2250000000000" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-gray-800 hover:bg-[#25D366] text-white flex items-center justify-center transition-colors" aria-label="WhatsApp">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Booking Column -->
+          <div class="lg:col-span-7 p-8 md:p-12 flex flex-col justify-center space-y-6">
+            <div>
+              <h3 class="font-serif text-3xl font-bold text-[#2D2D2D] mb-2">Prenez rendez-vous</h3>
+              <p class="text-[#666666] text-sm font-light">
+                Gagnez du temps en réservant directement votre créneau ou en contactant notre équipe via WhatsApp.
+              </p>
+            </div>
+
+            <div class="bg-[#FAF7F2] p-6 rounded-2xl border border-[#EAE3D9] space-y-4">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-full bg-[#25D366]/10 text-[#25D366] flex items-center justify-center shrink-0">
+                  <i data-lucide="message-circle" class="w-6 h-6"></i>
+                </div>
+                <div>
+                  <h4 class="font-serif font-bold text-[#2D2D2D]">Réservation instantanée WhatsApp</h4>
+                  <p class="text-xs text-[#666666]">Réponse rapide de notre équipe pour confirmer votre heure.</p>
+                </div>
+              </div>
+
+              <a href="https://wa.me/2250000000000" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#20ba5a] text-white py-4 rounded-xl font-medium text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <span>Réserver sur WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="border-t border-[#EAE3D9] pt-6">
+              <h4 class="font-serif font-bold text-[#2D2D2D] text-sm mb-3">Besoin d'un renseignement particulier ?</h4>
+              <p class="text-xs text-[#666666] leading-relaxed">
+                Nos conseillères sont à votre écoute pour toute demande concernant nos forfaits mariage, soins spécifiques ou cartes cadeaux Christy Fashion.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CHATBOT ASSISTANT FLOTTANT -->
+    <div id="chat-widget" class="fixed bottom-6 right-6 z-50">
+      <!-- Chat Toggle Button -->
+      <button id="chat-toggle" class="w-14 h-14 bg-[#C5A059] hover:bg-[#B08D4C] text-white rounded-full shadow-2xl flex items-center justify-center transition-all transform hover:scale-105 focus:outline-none relative group" aria-label="Ouvrir le chat">
+        <svg id="chat-icon" class="w-6 h-6 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+        <span class="absolute -top-1 -right-1 w-4 h-4 bg-green-500 rounded-full border-2 border-white animate-pulse"></span>
+        <span class="absolute right-full mr-3 bg-white text-[#2D2D2D] text-xs font-medium px-3 py-1 rounded-lg shadow-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+          Besoin d'aide ? Discutez avec nous !
+        </span>
+      </button>
+
+      <!-- Chat Box Window -->
+      <div id="chat-box" class="hidden absolute bottom-20 right-0 w-[90vw] sm:w-[380px] bg-white rounded-3xl shadow-2xl border border-[#EAE3D9] overflow-hidden flex flex-col transition-all duration-300 transform scale-95 opacity-0 origin-bottom-right" style="max-height: 550px; height: 500px;">
+        <!-- Chat Header -->
+        <div class="bg-[#2D2D2D] text-white p-4 flex items-center justify-between border-b border-gray-800">
+          <div class="flex items-center gap-3">
+            <div class="relative">
+              <div class="w-10 h-10 rounded-full bg-[#C5A059] text-white font-serif font-bold flex items-center justify-center text-sm">
+                CF
+              </div>
+              <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 rounded-full border-2 border-[#2D2D2D]"></span>
+            </div>
+            <div>
+              <h4 class="font-serif font-bold text-sm">Assistante Christy Fashion</h4>
+              <p class="text-[11px] text-gray-300">En ligne • Répond instantanément</p>
+            </div>
+          </div>
+          <button id="chat-close" class="text-gray-300 hover:text-white p-1 rounded-lg transition-colors">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <!-- Chat Messages Area -->
+        <div id="chat-messages" class="flex-1 p-4 overflow-y-auto space-y-3 bg-[#FAF7F2] text-sm">
+          <!-- Bot Welcome Message -->
+          <div class="flex items-start gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-[#C5A059] text-white font-bold flex items-center justify-center text-xs shrink-0">
+              CF
+            </div>
+            <div class="bg-white p-3 rounded-2xl rounded-tl-sm shadow-sm border border-[#EAE3D9] text-[#2D2D2D] max-w-[80%] space-y-1">
+              <p>Bonjour ! Bienvenue chez <strong>Christy Fashion</strong> aux Deux Plateaux. Comment puis-je vous aider aujourd'hui ? ✨</p>
+              <p class="text-[11px] text-gray-400">Posez-moi vos questions sur nos soins ou la réservation !</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Suggestion Chips -->
+        <div class="px-4 py-2 bg-white border-t border-[#F0EAD6] flex gap-2 overflow-x-auto no-scrollbar">
+          <button class="quick-chip shrink-0 bg-[#F5EFE6] hover:bg-[#EAE3D9] text-[#2D2D2D] text-xs px-3 py-1.5 rounded-full transition-colors border border-[#EAE3D9]">
+            🕒 Horaires
+          </button>
+          <button class="quick-chip shrink-0 bg-[#F5EFE6] hover:bg-[#EAE3D9] text-[#2D2D2D] text-xs px-3 py-1.5 rounded-full transition-colors border border-[#EAE3D9]">
+            ✂️ Services & Tresses
+          </button>
+          <button class="quick-chip shrink-0 bg-[#F5EFE6] hover:bg-[#EAE3D9] text-[#2D2D2D] text-xs px-3 py-1.5 rounded-full transition-colors border border-[#EAE3D9]">
+            📍 Adresse
+          </button>
+          <button class="quick-chip shrink-0 bg-[#F5EFE6] hover:bg-[#EAE3D9] text-[#2D2D2D] text-xs px-3 py-1.5 rounded-full transition-colors border border-[#EAE3D9]">
+            💬 Réserver WhatsApp
+          </button>
+        </div>
+
+        <!-- Chat Input Form -->
+        <form id="chat-form" class="p-3 bg-white border-t border-[#EAE3D9] flex items-center gap-2">
+          <input type="text" id="chat-input" placeholder="Écrivez votre message..." class="flex-1 bg-[#FAF7F2] border border-[#EAE3D9] rounded-xl px-4 py-2 text-sm focus:outline-none focus:border-[#C5A059] text-[#2D2D2D]" autocomplete="off" />
+          <button type="submit" class="bg-[#C5A059] hover:bg-[#B08D4C] text-white p-2.5 rounded-xl transition-colors shadow-sm flex items-center justify-center" aria-label="Envoyer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- JavaScript for Lucide icons & Mobile menu toggle & Chatbot -->
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+
+      // Mobile Menu Toggle logic
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      menuToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+
+      // Header shadow on scroll
+      window.addEventListener('scroll', () => {
+        const header = document.getElementById('header');
+        if (window.scrollY > 20) {
+          header.classList.add('shadow-md');
+        } else {
+          header.classList.remove('shadow-md');
+        }
+      });
+
+      // Chatbot Widget Logic
+      const chatToggle = document.getElementById('chat-toggle');
+      const chatClose = document.getElementById('chat-close');
+      const chatBox = document.getElementById('chat-box');
+      const chatForm = document.getElementById('chat-form');
+      const chatInput = document.getElementById('chat-input');
+      const chatMessages = document.getElementById('chat-messages');
+      const quickChips = document.querySelectorAll('.quick-chip');
+
+      function toggleChat() {
+        const isOpen = !chatBox.classList.contains('hidden');
+        if (isOpen) {
+          chatBox.classList.remove('scale-100', 'opacity-100');
+          chatBox.classList.add('scale-95', 'opacity-0');
+          setTimeout(() => chatBox.classList.add('hidden'), 300);
+        } else {
+          chatBox.classList.remove('hidden');
+          setTimeout(() => {
+            chatBox.classList.remove('scale-95', 'opacity-0');
+            chatBox.classList.add('scale-100', 'opacity-100');
+          }, 10);
+          chatInput.focus();
+          scrollToBottom();
+        }
+      }
+
+      chatToggle.addEventListener('click', toggleChat);
+      chatClose.addEventListener('click', toggleChat);
+
+      function scrollToBottom() {
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+
+      function addMessage(text, sender) {
+        const isBot = sender === 'bot';
+        const messageDiv = document.createElement('div');
+        messageDiv.className = `flex items-start gap-2.5 ${isBot ? '' : 'flex-row-reverse'}`;
+        
+        if (isBot) {
+          messageDiv.innerHTML = `
+            <div class="w-8 h-8 rounded-full bg-[#C5A059] text-white font-bold flex items-center justify-center text-xs shrink-0">CF</div>
+            <div class="bg-white p-3 rounded-2xl rounded-tl-sm shadow-sm border border-[#EAE3D9] text-[#2D2D2D] max-w-[80%] text-sm leading-relaxed">${text}</div>
+          `;
+        } else {
+          messageDiv.innerHTML = `
+            <div class="bg-[#2D2D2D] text-white p-3 rounded-2xl rounded-tr-sm shadow-sm max-w-[80%] text-sm leading-relaxed">${text}</div>
+          `;
+        }
+        
+        chatMessages.appendChild(messageDiv);
+        scrollToBottom();
+      }
+
+      function handleBotResponse(userQuery) {
+        // Show typing indicator
+        const typingId = 'typing-' + Date.now();
+        const typingDiv = document.createElement('div');
+        typingDiv.id = typingId;
+        typingDiv.className = 'flex items-start gap-2.5';
+        typingDiv.innerHTML = `
+          <div class="w-8 h-8 rounded-full bg-[#C5A059] text-white font-bold flex items-center justify-center text-xs shrink-0">CF</div>
+          <div class="bg-white p-3 rounded-2xl rounded-tl-sm shadow-sm border border-[#EAE3D9] text-gray-400 text-xs italic flex items-center gap-1">
+            <span>Christy tape un message</span>
+            <span class="animate-bounce">.</span><span class="animate-bounce delay-100">.</span><span class="animate-bounce delay-200">.</span>
+          </div>
+        `;
+        chatMessages.appendChild(typingDiv);
+        scrollToBottom();
+
+        setTimeout(() => {
+          document.getElementById(typingId)?.remove();
+          
+          const query = userQuery.toLowerCase();
+          let reply = "Je vous invite à nous contacter directement sur WhatsApp au +225 00 00 00 00 00 ou à réserver via notre bouton WhatsApp pour plus de détails ! 😊";
+
+          if (query.includes('horaire') || query.includes('heure') || query.includes('ouvert') || query.includes('jours')) {
+            reply = "Nos horaires d'ouverture sont :<br>• <strong>Lundi au Samedi :</strong> 08h00 – 20h30<br>• <strong>Dimanche :</strong> 14h00 – 20h00<br>Idéal pour passer avant ou après le travail ! ✨";
+          } else if (query.includes('service') || query.includes('tress') || query.includes('coiff') || query.includes('massage') || query.includes('soin')) {
+            reply = "Chez Christy Fashion aux Deux Plateaux, nous proposons :<br>1. <strong>Coiffure & Tresses</strong> (nattes, vanilles, perruques)<br>2. <strong>Massages relaxants</strong><br>3. <strong>Soins du visage</strong> & éclat<br>4. <strong>Coloration & Brushing</strong><br>5. <strong>Soins capillaires</strong> profonds<br>Souhaitez-vous réserver l'un de ces soins ?";
+          } else if (query.includes('adresse') || query.includes('situe') || query.includes('lieu') || query.includes('cocody') || query.includes('plateaux')) {
+            reply = "📍 Nous sommes situés aux <strong>Deux Plateaux, Cocody, Abidjan</strong>. Un cadre chaleureux et discret vous y attend.";
+          } else if (query.includes('whatsapp') || query.includes('reserv') || query.includes('rendez') || query.includes('rdv') || query.includes('contact')) {
+            reply = "Vous pouvez réserver instantanément en cliquant sur ce lien WhatsApp : <br><br><a href='https://wa.me/2250000000000' target='_blank' class='inline-block bg-[#25D366] text-white font-medium px-4 py-2 rounded-xl mt-1 shadow'>📱 Réserver sur WhatsApp</a>";
+          } else if (query.includes('bonjour') || query.includes('salut') || query.includes('hello')) {
+            reply = "Bonjour ! C'est un plaisir de vous accueillir chez Christy Fashion. Comment puis-je vous renseigner aujourd'hui ?";
+          } else if (query.includes('prix') || query.includes('tarif') || query.includes('combien')) {
+            reply = "Nos tarifs varient selon la prestation choisie (longueur des tresses, type de soin). Contactez-nous sur WhatsApp pour recevoir notre grille tarifaire détaillée ! 💬";
+          }
+
+          addMessage(reply, 'bot');
+        }, 800);
+      }
+
+      chatForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = chatInput.value.trim();
+        if (!text) return;
+        addMessage(text, 'user');
+        chatInput.value = '';
+        handleBotResponse(text);
+      });
+
+      quickChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          const text = chip.textContent.trim();
+          addMessage(text, 'user');
+          handleBotResponse(text);
+        });
+      });
+    </script>
+  </body>
+</html>
